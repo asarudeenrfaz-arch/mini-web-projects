@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#f4f1ec;color:#222;display:flex;justify-content:center;padding:24px}
+main{width:100%;max-width:520px;background:#fff;border-radius:14px;padding:24px}
+h1{margin:0 0 8px}h2{font-size:17px;margin:24px 0 8px}
+.total{font-size:18px}.total b{font-size:28px;color:#0b7a5b;margin-left:6px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+form input:first-child,form button{grid-column:1/-1}
+input,select{padding:10px;border:1px solid #cfc9bf;border-radius:8px;font-size:16px}
+button{padding:11px;border:0;border-radius:8px;background:#0b7a5b;color:#fff;font-size:15px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0b7a5b;outline-offset:2px}
+.bar{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px}
+.bar span:first-child{width:80px}
+.fill{height:12px;background:#0b7a5b;border-radius:6px}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #eee}
+li small{color:#777;display:block}
+li button{background:transparent;color:#b3261e;padding:4px 8px}
