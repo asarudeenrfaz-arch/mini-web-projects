@@ -1,16 +1,9 @@
-# Todo App
-A simple task manager. Add, complete, delete and filter tasks. Data is saved in your browser (localStorage).
+# Mini Web Projects
+Four beginner-friendly projects built with HTML, CSS and JavaScript.
 
-**Tech:** HTML, CSS, JavaScript
-
-## Run
-Open `index.html` in a browser. No install needed.
-
-## Features
-- Add / delete tasks
-- Mark tasks done
-- Filter: All / Active / Done
-- Tasks stay after refresh
-
-## Future ideas
-Edit tasks, due dates, drag to reorder.
+| Project | Live demo |
+|---|---|
+| Todo App | [Open](https://asarudeenrfaz-arch.github.io/mini-web-projects/todo-app/) |
+| Weather App | [Open](https://asarudeenrfaz-arch.github.io/mini-web-projects/weather-app/) |
+| Expense Tracker | [Open](https://asarudeenrfaz-arch.github.io/mini-web-projects/expense-tracker/) |
+| Typing Speed Test | [Open](https://asarudeenrfaz-arch.github.io/mini-web-projects/typing-speed-test/) |
